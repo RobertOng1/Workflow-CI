@@ -1,0 +1,37 @@
+{
+  "run_id": "8b5879c43c0f41ea88771064d7b3c64d",
+  "experiment_id": "0",
+  "artifact_uri": "file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/0/8b5879c43c0f41ea88771064d7b3c64d/artifacts",
+  "model_uri": "runs:/8b5879c43c0f41ea88771064d7b3c64d/model",
+  "timestamp_utc": "2026-12-19T10:40:27.027763+00:00",
+  "git_sha": "01a4dd655733a7a423582dbd274746b8c6b6b1b0",
+  "params": {
+    "n_estimators": 200,
+    "max_depth": null,
+    "min_samples_split": 5,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "metrics": {
+    "training_score": 0.9764035239246848,
+    "training_accuracy_score": 0.9764035239246848,
+    "training_precision_score": 0.9772869712613353,
+    "training_recall_score": 0.9764035239246848,
+    "training_f1_score": 0.9765481730379493,
+    "training_log_loss": 0.12846951539021959,
+    "training_roc_auc": 0.998038579350247,
+    "test_score": 0.9009257979825894,
+    "test_accuracy_score": 0.9009257979825894,
+    "test_precision_score": 0.9009803353035835,
+    "test_recall_score": 0.9009257979825894,
+    "test_f1_score": 0.9009525932743175,
+    "test_log_loss": 0.2589842858599634,
+    "test_roc_auc": 0.9573491004868084,
+    "test_precision_canceled": 0.8478718921196797,
+    "test_recall_canceled": 0.8496621621621622,
+    "test_f1_canceled": 0.8487660831048303,
+    "test_average_precision": 0.9344620172361767,
+    "test_matthews_corrcoef": 0.7751002518109419,
+    "accuracy_gap_train_test": 0.07547772594209534
+  }
+}
