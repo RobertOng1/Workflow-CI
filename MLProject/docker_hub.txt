@@ -1,0 +1,14 @@
+Docker Hub Repository
+=====================
+
+URL       : https://hub.docker.com/r/robertong/hotel-reservations-model
+Image Tag : robertong/hotel-reservations-model:latest
+
+Pull & Run Locally (for Kriteria 4)
+-----------------------------------
+docker pull robertong/hotel-reservations-model:latest
+docker run --rm -p 5005:8080 robertong/hotel-reservations-model:latest
+
+Health Check
+------------
+curl http://127.0.0.1:5005/ping

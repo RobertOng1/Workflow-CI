@@ -1,0 +1,13 @@
+name: hotel-reservations-cancellation-ci
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      n_estimators: {type: int, default: 200}
+      max_depth: {type: string, default: "None"}
+      min_samples_split: {type: int, default: 5}
+      class_weight: {type: string, default: "balanced"}
+      data_dir: {type: string, default: "hotelreservations_preprocessing"}
+    command: "python modelling.py --n-estimators {n_estimators} --max-depth {max_depth} --min-samples-split {min_samples_split} --class-weight {class_weight} --data-dir {data_dir}"
